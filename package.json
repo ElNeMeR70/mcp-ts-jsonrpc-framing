@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/mcp-ts-jsonrpc-framing",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) JSON-RPC 2.0 request/response framer.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
